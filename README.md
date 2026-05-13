@@ -3,7 +3,7 @@
 
 Este repositório contém implementações em JavaScript de exercícios de controle de repetição utilizando estruturas de laço `while` e `do...while`.
 
-## Tarefas
+## Tarefas     
 
 ### 🔢 1 - Validação de Senha
 Defina uma senha fixa no seu código (ex: "1234"). O programa deve pedir para o usuário digitar a senha. O fluxo deve obrigatoriamente pedir a senha pelo menos uma vez e continuar pedindo até que o usuário digite a senha correta. Ao acertar, exiba "Acesso Permitido".
